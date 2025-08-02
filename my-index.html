@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacifique - Web Developer & Designer</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="my-css.css">
+   <script src="my.javs.js"></script>
+   <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+        </script>
+        <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "uviMikjvo853F3rCu",
+            });
+        })();
+        </script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div class="spaceship" id="spaceship"></div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo"><a href="#about">Pacifique</a></div>
+        <ul class="nav-links">
+            <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#skills"><i class="fas fa-cogs"></i> Skills</a></li>
+            <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+    <!-- end navigation -->
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm Nzayihorana Djibu Pacifique</h1>
+            <h2>I'm a <span class="text-animation">
+                <span>Web Developer</span>
+                <span>Web Designer</span>
+            </span></h2>
+            <p>I create beautiful, functional websites and digital 
+                experiences that help businesses grow and succeed in the digital world.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary"><i class="fas fa-eye"></i> View My Work</a>
+                <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+            </div>
+        </div>
+    </section>
+    <!-- end hero section -->
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="profile-3d"><img src="my-img.jpg" class="proimg"></div>
+            </div>
+            <div class="about-text">
+                <h3>Web Developer & Designer</h3>
+                <p>Hello! I'm Nzayihorana Djibu Pacifique, a passionate web developer and designer with expertise in creating stunning digital experiences. With a strong foundation in both frontend and backend technologies, I bring ideas to life through clean code and beautiful design.</p>
+                <p>I specialize in HTML, CSS, JavaScript, and modern frameworks to create responsive, user-friendly websites that perform exceptionally well across all devices. My design philosophy focuses on simplicity, functionality, and aesthetics.</p>
+                <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or sharing my knowledge through my YouTube channel.</p>
+                <div class="social-links">
+                    <a href="#contact" class="social-link">
+                        <i class="fas fa-envelope"></i></a>
+                    <a href="#contact" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#contact" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#contact" class="social-link"><i class="fas fa-phone"></i></a>
+                    <a href="#contact" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end about section -->
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h3>HTML</h3>
+                <p>Creating semantic, accessible markup that forms the foundation of every website I build.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                <h3>CSS</h3>
+                <p>Designing beautiful, responsive layouts with modern CSS techniques and frameworks.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <h3>JavaScript</h3>
+                <p>Building interactive, dynamic web experiences with vanilla JS and modern frameworks.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-java"></i></div>
+                <h3>Java</h3>
+                <p>Developing robust backend solutions and Android applications with Java.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                <h3>C++</h3>
+                <p>Creating high-performance applications and understanding low-level programming concepts.</p>
+            </div>
+        </div>
+    </section>
+  <!-- end skills secion-->
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <div class="project-content">
+                    <h3>E-Commerce Website</h3>
+                    <p>A fully responsive e-commerce platform with shopping cart, user authentication, and payment processing.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Mobile App UI</h3>
+                    <p>A sleek mobile application interface designed for a fitness tracking app with smooth animations.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">UI/UX</span>
+                        <span class="project-tag">Figma</span>
+                        <span class="project-tag">Prototyping</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-database"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+                    <p>A dynamic portfolio website with 3D elements, smooth scrolling, and interactive features.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Three.js</span>
+                        <span class="project-tag">GSAP</span>
+                        <span class="project-tag">Responsive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--end projecs section-->
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon"><a  href="#contact" class="agat">
+                        <i class="fas fa-envelope"></i></a>                    
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>nzayihoranadjibu@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><a  href="#" class="agat">
+                        <i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="contact-details">
+                        <h4>WhatsApp</h4>
+                        <p>+250 799362431</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><a  href="https://www.linkedin.com/in/nzayihorana-djibu-pacifique-917824323/?lipi=
+                        urn%3Ali%3Apage%3Ad_flagship3_feed%3BcRtxQCbcRQarZ7vBGozlZQ%3D%3D" class="agat">
+                        <i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <div class="contact-details">
+                        <h4>LinkedIn</h4>
+                        <p>nzayihorana djibu pacifique</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><a  href="#contact" class="agat">
+                        <i class="fas fa-phone"></i></a>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <p>+250 799362431</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><a  href="http://www.youtube.com/@DST-3002" class="agat">
+                        <i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="contact-details">
+                        <h4>YouTube</h4>
+                        <p>c.b class</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" >
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                
+                    <label for="subject">Subject</label>
+                    <input type="text" name="subject" id="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" onclick="sendMail()" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+    <!--end contact section-->
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Nzayihorana Djibu Pacifique. All rights reserved.</p>
+    </footer>
+    <!--end footer-->
+</body>
+</html>
